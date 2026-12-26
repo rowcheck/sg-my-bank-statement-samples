@@ -1,0 +1,174 @@
+{
+  "name": "sg-my-bank-statement-samples",
+  "version": "1.0.0",
+  "amount_sign": "money in is positive, money out is negative",
+  "statements": [
+    {
+      "id": "01-sg-savings-multiline",
+      "pdf": "statements/01-sg-savings-multiline.pdf",
+      "answer": "answers/01-sg-savings-multiline.csv",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "savings",
+      "transactions": 16,
+      "balance_printed": "each row",
+      "opening": "8250.40",
+      "closing": "15394.44",
+      "features": [
+        "dates without a year",
+        "descriptions over 2-3 lines"
+      ]
+    },
+    {
+      "id": "02-sg-current-page-breaks",
+      "pdf": "statements/02-sg-current-page-breaks.pdf",
+      "answer": "answers/02-sg-current-page-breaks.csv",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "current",
+      "transactions": 85,
+      "balance_printed": "each row",
+      "opening": "42110.00",
+      "closing": "38653.53",
+      "features": [
+        "several pages",
+        "balance carried and brought forward at every page break"
+      ]
+    },
+    {
+      "id": "03-sg-december-january",
+      "pdf": "statements/03-sg-december-january.pdf",
+      "answer": "answers/03-sg-december-january.csv",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "savings",
+      "transactions": 20,
+      "balance_printed": "each row",
+      "opening": "3120.75",
+      "closing": "2570.68",
+      "features": [
+        "dates without a year",
+        "period crosses 31 December"
+      ]
+    },
+    {
+      "id": "04-sg-two-accounts",
+      "pdf": "statements/04-sg-two-accounts.pdf",
+      "answer": "answers/04-sg-two-accounts.csv",
+      "country": "SG",
+      "currency": "SGD+USD",
+      "type": "consolidated",
+      "transactions": 19,
+      "balance_printed": "each row",
+      "opening": {
+        "000-00004-1": "5000.00",
+        "000-00004-2": "1200.00"
+      },
+      "closing": {
+        "000-00004-1": "6204.85",
+        "000-00004-2": "826.35"
+      },
+      "features": [
+        "two accounts in one PDF",
+        "two currencies"
+      ]
+    },
+    {
+      "id": "05-sg-credit-card",
+      "pdf": "statements/05-sg-credit-card.pdf",
+      "answer": "answers/05-sg-credit-card.csv",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "credit card",
+      "transactions": 20,
+      "balance_printed": "none",
+      "opening": "900.00",
+      "closing": "3370.03",
+      "features": [
+        "no running balance",
+        "credits marked CR",
+        "foreign amount on a second line",
+        "post date and transaction date"
+      ]
+    },
+    {
+      "id": "06-my-trailing-signs",
+      "pdf": "statements/06-my-trailing-signs.pdf",
+      "answer": "answers/06-my-trailing-signs.csv",
+      "country": "MY",
+      "currency": "MYR",
+      "type": "savings",
+      "transactions": 34,
+      "balance_printed": "each row",
+      "opening": "6400.00",
+      "closing": "10837.78",
+      "features": [
+        "one amount column with + or - after the number",
+        "bilingual Malay/English headers"
+      ]
+    },
+    {
+      "id": "07-my-overdrawn-dr",
+      "pdf": "statements/07-my-overdrawn-dr.pdf",
+      "answer": "answers/07-my-overdrawn-dr.csv",
+      "country": "MY",
+      "currency": "MYR",
+      "type": "current",
+      "transactions": 24,
+      "balance_printed": "each row",
+      "opening": "850.00",
+      "closing": "4213.84",
+      "features": [
+        "overdrawn balances marked DR",
+        "dates without a year",
+        "bilingual headers"
+      ]
+    },
+    {
+      "id": "08-my-daily-balance",
+      "pdf": "statements/08-my-daily-balance.pdf",
+      "answer": "answers/08-my-daily-balance.csv",
+      "country": "MY",
+      "currency": "MYR",
+      "type": "savings",
+      "transactions": 30,
+      "balance_printed": "last row of each day",
+      "opening": "15300.20",
+      "closing": "16140.58",
+      "features": [
+        "balance printed only on the last row of each day"
+      ]
+    },
+    {
+      "id": "09-my-newest-first",
+      "pdf": "statements/09-my-newest-first.pdf",
+      "answer": "answers/09-my-newest-first.csv",
+      "country": "MY",
+      "currency": "MYR",
+      "type": "current",
+      "transactions": 26,
+      "balance_printed": "each row",
+      "opening": "9870.10",
+      "closing": "13239.91",
+      "features": [
+        "newest transaction first, so balances run backwards"
+      ]
+    },
+    {
+      "id": "10-sg-scanned",
+      "pdf": "statements/10-sg-scanned.pdf",
+      "answer": "answers/10-sg-scanned.csv",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "savings",
+      "transactions": 14,
+      "balance_printed": "each row",
+      "opening": "2045.15",
+      "closing": "5835.79",
+      "features": [
+        "image only, no text layer",
+        "slightly tilted scan"
+      ]
+    }
+  ]
+}
